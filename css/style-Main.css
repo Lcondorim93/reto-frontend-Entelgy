@@ -1,0 +1,62 @@
+.content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+/* Main Content */
+
+.main-content {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+main.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.main-content h1 {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+}
+
+/* Paginación */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin: 32px 0;
+    font-family: system-ui, sans-serif;
+}
+
+.pagination button {
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #f3f4f6;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.pagination #page {
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: #111827;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}

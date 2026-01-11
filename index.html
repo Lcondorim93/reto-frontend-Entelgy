@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto FrontEnd</title>
+    <link rel="stylesheet" href="css/style-Global.css">
+    <link rel="stylesheet" href="css/style-header.css">
+    <link rel="stylesheet" href="css/style-Main.css">
+    <link rel="stylesheet" href="css/style-Footer.css">
+    <script src="js/components/wc-header.js" defer></script>
+    <script src="js/components/wc-Footer.js" defer></script>
+    <script src="js/components/country-modal/country-modal.js" defer></script>
+    <script src="js/components/pagination/app-pagination.js" defer></script>
+    <script type="module" src="js/components/wc-main.js" defer></script>
+    <script type="module" src="js/components/services/countries.service.js" defer></script>
+    <script type="module" src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <app-header
+        strong-content="🌍 Reto Entelgy"
+        ancor-links="Inicio,Favoritos">
+        </app-header>
+    </header>
+    <main class="content">
+        <div class="main-content">
+            <h1 id="title-main">Países de América</h1>
+            <app-countries-cards>
+            </app-countries-cards>
+            <app-pagination>
+            </app-pagination>
+        </div>
+    </main>
+    <footer class="footer">
+        <app-footer footer-content="© 2026 Países de América · API: restcountries.com"></app-footer>
+    </footer>
+    <country-modal></country-modal>
+    <app-favorites></app-favorites>
+</body>
+</html>
